@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QUIZ Educativo - Matemática para Crianças</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🎯 Missão Matemática</h1>
+      <p class="subtitulo">Responda com calma. Você está indo bem!</p>
+    </header>
+
+    <div class="quiz-container">
+      <div class="progress-bar">
+        <div id="progress" class="progress-fill"></div>
+      </div>
+
+      <div class="question-section">
+        <h2 id="question">Pergunta aqui</h2>
+        
+        <div class="visual-content">
+          <div id="visual-display" class="visual-display"></div>
+        </div>
+
+        <div id="feedback" class="feedback"></div>
+      </div>
+
+      <div class="options-section">
+        <div id="options" class="options-grid"></div>
+      </div>
+
+      <div class="score-section">
+        <p id="score">🌟 Estrelas: 0</p>
+        <button id="nextBtn" class="btn-next" onclick="proximaPergunta()" style="display:none;">
+          Próxima Pergunta
+        </button>
+      </div>
+    </div>
+
+    <footer>
+        <footer>
+      <p> Apoio Líder PCD Tia Ane Caroline</p>
+    </footer>
+      <p>Criado com ❤️  de Devjr Larysse Mendes</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
